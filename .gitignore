@@ -1,0 +1,6 @@
+# build/patch artefacts
+.backup/
+.preview/
+_patch.py
+__pycache__/
+.DS_Store
