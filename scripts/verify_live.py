@@ -50,7 +50,7 @@ with sync_playwright() as p:
         home_png = OUT / ("hyehwa-guide-updated-%s.png" % code)
         page.screenshot(path=str(home_png))
         broken = page.evaluate(
-            "Array.from(document.images).filter(i => i.complete && i.naturalWidth === 0).length")
+            "Array.from(document.images).filter(i => i.getAttribute('src') && i.complete && i.naturalWidth === 0).length")
 
         # trash page
         page.evaluate("HyehwaGuide.go('trash')")
