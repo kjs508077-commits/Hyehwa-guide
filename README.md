@@ -1,7 +1,10 @@
-# 혜화·명동 Stay — 게스트 가이드 (4개 국어)
+# 혜화문명동 — 게스트 가이드 (4개 국어)
 
-서울 종로구 동숭4나길 23-4 B02호(혜화·명동 Stay) 게스트용 모바일 웹 가이드입니다.
+서울 종로구 동숭4나길 23-4 B02호(**혜화문명동**, 영문 표기 `Hyehwamun Myeongdong`) 게스트용 모바일 웹 가이드입니다.
 `projects/neuldam-guide/`(늘담스테이)와 같은 구조·같은 완성도로 만들었습니다.
+
+- **배포 주소**: https://kjs508077-commits.github.io/Hyehws-guide/
+- **QR**: `downloads/hyehwa-guide-qr.png` (같은 URL, `python3 make_qr.py`로 재생성)
 
 ## 구성
 
@@ -10,8 +13,11 @@ index.html            껍데기(상단바·언어 토글·탭바·라이트박�
 assets/style.css      디자인 (늘담 가이드와 같은 팔레트 계열, 혜화용 색으로 조정)
 assets/app.js         화면 렌더 · 언어 전환 · 복사 · 아코디언 · 체크리스트
 i18n/{ko,en,zh,ja}.json  4개 국어 문구 (구조 동일)
-img/*.webp            사진 (모두 WebP, 1.7MB)
+img/*.webp            사진 (모두 WebP)
 build.py              검증 + dist 빌드 (+ --preview 로 단일 HTML 미리보기)
+deploy.sh             빌드 → main 푸시 → gh-pages 강제 푸시
+make_qr.py            배포 URL QR 코드 생성
+scripts/verify_live.py 배포본을 모바일 뷰포트(430×932)로 열어 4개 국어 확인 + 스크린샷
 dist/                 배포용 결과물
 ```
 
@@ -30,24 +36,37 @@ python3 build.py --preview  # dist + .preview/hyehwa-guide-preview.html (파일 
   건물 외관 사진, 배출 시간 `19:00` 이 실제로 들어 있는지 확인
 - `dist/` 생성 후 CSS·JS에 내용 해시 `?v=`, 이미지마다 `window.__IMGVER__` 해시,
   i18n에 `<meta name="nd-ver">` 해시를 넣어 캐시 갱신
-- `.nojekyll`, `robots.txt` 생성 (GitHub Pages 그대로 배포 가능)
+- `.nojekyll`, `robots.txt`(`Disallow: /` — 검색 색인 차단) 생성
 
-## 내용 출처 (2026-11-29 확인)
+## 배포
 
-| 항목 | 값 | 출처 |
-| --- | --- | --- |
-| 숙소명 | 혜화·명동 Stay | 사용자 요청 / 에어비앤비 리스팅 |
-| 주소 | 서울특별시 종로구 동숭4나길 23-4, B02호 (03085) | 에어비앤비 체크인 안내 메시지 |
-| 체크인 / 체크아웃 | 16:00 / 12:00 | 에어비앤비 `체크인당일(혜화)` 실제 발송본 |
-| 현관 비밀번호 | 4411* (별표까지) | 에어비앤비 2026-11-27 발송본 |
-| 와이파이 | U+Net9D78 / H8B8643F#9 | 에어비앤비 발송본 + 드라이브 `숙소안내문구모음(혜화).pptx` |
-| 세탁기 | LG전자 트롬 드럼세탁기 19kg, F19WDWP | 사용자 쿠팡 링크 |
-| 건조기 | LG전자 듀얼 인버터 히트펌프 트롬 건조기 10kg, RH10WTA | 사용자 쿠팡 링크 |
-| 보일러 | 경동나비엔 NR-60DS | 사용자 사진 + pptx |
-| 도어락 | KOCOM (밖: 터치 후 비밀번호+*, 안: 손잡이 그대로) | 사용자 사진 |
-| 쓰레기 | 큰방 발코니 트롤리 / 월·수·금 19:00~21:00 계단 위 | 사용자 사진 + pptx |
-| 건물 외관·걷는 길 | `img/way-01~09`, `img/way-map` | 드라이브 `숙소 찾아오는길.pptx` |
-| 공간 사진 | 침실2·다이닝·주방·욕실·세탁실·쉼터 | 드라이브 `혜화` 폴더 사진 |
+```bash
+sh deploy.sh     # build.py → main 푸시 → gh-pages(강제) 푸시
+```
+
+- 저장소: https://github.com/kjs508077-commits/Hyehws-guide
+  - `main` = 소스, `gh-pages` = `dist/` 내용만 루트에 (Pages 소스: `gh-pages` / `/`, legacy build)
+- 사이트: https://kjs508077-commits.github.io/Hyehws-guide/ (1~2분 뒤 반영)
+- 저장소 이름이 `Hyehws-guide`(생성 시 오타)입니다. `hyehwa-guide`로 이름을 바꾸면
+  Pages 주소도 `https://kjs508077-commits.github.io/hyehwa-guide/` 로 바뀌므로,
+  이름을 바꾼 뒤에는 `python3 make_qr.py "새 URL" downloads/hyehwa-guide-qr.png` 로 QR을 다시 만들어야 합니다.
+- 인증: 이 작업 환경의 git은 GitHub 연결로 이미 로그인돼 있습니다(저장소 생성·이름 변경 권한은 없음).
+
+## 내용 원칙 (2026-11-29 수정)
+
+| 항목 | 내용 |
+| --- | --- |
+| 숙소명 | **혜화문명동** (EN `Hyehwamun Myeongdong` / 中 `惠化门明洞` / 日 `恵化門明洞`) |
+| 쓰레기 | **기본은 큰방 커튼 뒤 베란다 트롤리에 분리해 모아 두기**(퇴실 후 호스트·청소팀 처리). 외부 배출(월·수·금 19:00~21:00, 계단 위)은 **꼭 필요하거나 원할 때만**, 되도록 하지 않는 편이 좋다는 안내를 4개 국어 첫 카드로 배치 |
+| 세탁기·건조기 | 가전 카드 맨 위에 **위치 — 큰방 커튼 뒤 베란다** 안내 + 베란다 실사진 |
+| 주소 | 서울특별시 종로구 동숭4나길 23-4, B02호 (03085) |
+| 체크인 / 체크아웃 | 16:00 / 12:00 |
+| 현관 비밀번호 | 4411* (별표까지) |
+| 와이파이 | U+Net9D78 / H8B8643F#9 |
+| 세탁기 | LG전자 트롬 드럼세탁기 19kg, F19WDWP |
+| 건조기 | LG전자 듀얼 인버터 히트펌프 트롬 건조기 10kg, RH10WTA |
+| 보일러 | 경동나비엔 NR-60DS |
+| 도어락 | KOCOM (밖: 터치 후 비밀번호+*, 안: 손잡이 그대로) |
 
 ## 사진 가공
 
@@ -57,15 +76,13 @@ python3 build.py --preview  # dist + .preview/hyehwa-guide-preview.html (파일 
 - 세탁기·건조기 조작부는 pptx 사진에서 잘라 사용 (`washer-panel`, `dryer-panel`)
 - 걷는 길 사진은 pptx의 빨간 화살표 사진을 그대로 사용 (게스트가 화살표를 따라오도록)
 
-## 배포 (아직 하지 않음)
-
-브리프에 따라 배포는 사용자가 저장소를 만든 뒤 별도로 진행합니다. GitHub Pages 기준:
+## 검증
 
 ```bash
-cd projects/hyehwa-guide
-python3 build.py
-# 새 저장소(예: hyehwa-guide)에 dist/ 내용을 올리면 그대로 동작
+TMPDIR=/workspace/.cache/tmp PLAYWRIGHT_BROWSERS_PATH=/workspace/.cache/ms-playwright \
+LD_LIBRARY_PATH=/workspace/.cache/chromedeps/usr/lib/x86_64-linux-gnu \
+python3 scripts/verify_live.py [배포URL]
 ```
 
-늘담 가이드처럼 `kjs508077-commits/hyehwa-guide` 저장소 → Settings → Pages →
-`main` 브랜치 `/docs` 또는 루트로 지정하면 `https://kjs508077-commits.github.io/hyehwa-guide/` 로 열립니다.
+430×932 모바일 뷰포트로 배포본을 열어 4개 국어의 제목·쓰레기 기본 안내·세탁기 위치를 확인하고,
+`downloads/hyehwa-guide-updated-<lang>.png` · `-trash-<lang>.png` · `-laundry-<lang>.png` 를 저장합니다.
