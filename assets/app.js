@@ -7,7 +7,9 @@
   var LINKS = {
     naver: 'https://map.naver.com/p/search/' + encodeURIComponent('서울 종로구 동숭4나길 23-4'),
     kakao: 'https://map.kakao.com/link/search/' + encodeURIComponent('동숭4나길 23-4'),
-    google: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('23-4 Dongsung 4na-gil, Jongno-gu, Seoul')
+    google: 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('23-4 Dongsung 4na-gil, Jongno-gu, Seoul'),
+    youtube: 'https://www.youtube.com/shorts/PcwylFau_mM',
+    ytEmbed: 'https://www.youtube.com/embed/PcwylFau_mM?rel=0&playsinline=1&autoplay=1'
   };
   var WIFI = { id: 'U+Net9D78', pw: 'H8B8643F#9' };
   var DOOR = '4411*';
@@ -150,6 +152,19 @@
           '<img src="' + asset('img/way-map.webp') + '" alt="' + esc(w.mapPhoto.title) + '" loading="lazy">' +
           '<span class="zoom">🔍 ' + esc(w.mapPhoto.zoom) + '</span></div>' +
           '<div class="figcap">' + esc(w.mapPhoto.cap) + '</div></div>' +
+      '</div>' +
+
+      '<div class="block">' +
+        '<div class="sec-head"><span class="emoji">🎬</span><div><h2>' + esc(w.video.title) + '</h2><p>' + esc(w.video.hint) + '</p></div></div>' +
+        '<div class="videobox" id="videobox">' +
+          '<img src="' + asset('img/video-frame.webp') + '" alt="' + esc(w.video.title) + '" loading="lazy">' +
+          '<button type="button" class="playbtn" data-action="play" aria-label="' + esc(w.video.play) + '">' +
+            '<span class="circle"><svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="#3E5A46"/></svg></span>' +
+            '<span class="tag">▶ ' + esc(w.video.play) + '</span>' +
+          '</button>' +
+        '</div>' +
+        '<div class="btns"><a class="btn" href="' + LINKS.youtube + '" target="_blank" rel="noopener"><span>▶ ' + esc(w.video.external) + '</span></a></div>' +
+        '<div class="figcap">' + esc(w.video.note) + '</div>' +
       '</div>' +
 
       '<div class="block">' +
@@ -576,6 +591,12 @@
       state.checks[id] = !state.checks[id];
       el.classList.toggle('on', !!state.checks[id]);
       updateProgress();
+    } else if (a === 'play') {
+      var box = document.getElementById('videobox');
+      if (box) {
+        box.innerHTML = '<iframe src="' + LINKS.ytEmbed + '" title="' + esc(t().way.video.title) +
+          '" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>';
+      }
     }
   });
   app.addEventListener('keydown', function (e) {

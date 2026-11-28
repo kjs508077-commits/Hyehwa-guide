@@ -128,6 +128,13 @@
       "cap": "Tap the photo to see it larger. Follow the red line.",
       "zoom": "Zoom"
     },
+    "video": {
+      "title": "Walking route video",
+      "hint": "A short video of the actual walk from Hyehwa Station Exit 1 to the house — the turns are easier to follow than in photos.",
+      "play": "Play video",
+      "external": "Watch on YouTube",
+      "note": "YouTube may not open in mainland China and some other regions. If it doesn't play, please follow the photos below."
+    },
     "stepsTitle": "Walking directions",
     "stepsSub": "Follow the red arrows in each photo",
     "steps": [

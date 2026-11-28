@@ -22,6 +22,7 @@ IMG = [
     "img/space-kitchen.webp", "img/space-bath.webp", "img/space-laundry.webp",
     "img/space-lounge.webp",
     "img/way-map.webp",
+    "img/video-frame.webp",
     "img/way-01.webp", "img/way-02.webp", "img/way-03.webp", "img/way-04.webp",
     "img/way-05.webp", "img/way-06.webp", "img/way-07.webp", "img/way-08.webp",
     "img/way-09.webp",
@@ -36,6 +37,7 @@ REQUIRED = {
     "address": "동숭4나길 23-4",
     "building photo": "img/way-09.webp",
     "trash days": "19:00",
+    "route video": "PcwylFau_mM",
 }
 
 
