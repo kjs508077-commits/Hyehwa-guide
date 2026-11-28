@@ -125,7 +125,8 @@ def main() -> None:
     shutil.copy2(ROOT / "index.html", dist / "index.html")
     for folder in ["assets", "i18n", "img"]:
         shutil.copytree(ROOT / folder, dist / folder)
-    (dist / "robots.txt").write_text("User-agent: *\nDisallow:\n", encoding="utf-8")
+    # 검색 색인 차단 — 현관 비밀번호·와이파이가 들어 있는 페이지라 링크로만 공유한다.
+    (dist / "robots.txt").write_text("User-agent: *\nDisallow: /\n", encoding="utf-8")
 
     # cache-busting: stamp css/js URLs with their content hash
     idx = dist / "index.html"
