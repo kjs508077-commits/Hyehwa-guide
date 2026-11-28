@@ -3,7 +3,7 @@
 서울 종로구 동숭4나길 23-4 B02호(**혜화문명동**, 영문 표기 `Hyehwamun Myeongdong`) 게스트용 모바일 웹 가이드입니다.
 `projects/neuldam-guide/`(늘담스테이)와 같은 구조·같은 완성도로 만들었습니다.
 
-- **배포 주소**: https://kjs508077-commits.github.io/Hyehws-guide/
+- **배포 주소**: https://kjs508077-commits.github.io/hyehwa-guide/
 - **QR**: `downloads/hyehwa-guide-qr.png` (같은 URL, `python3 make_qr.py`로 재생성)
 
 ## 구성
@@ -44,12 +44,12 @@ python3 build.py --preview  # dist + .preview/hyehwa-guide-preview.html (파일 
 sh deploy.sh     # build.py → main 푸시 → gh-pages(강제) 푸시
 ```
 
-- 저장소: https://github.com/kjs508077-commits/Hyehws-guide
+- 저장소: https://github.com/kjs508077-commits/hyehwa-guide
   - `main` = 소스, `gh-pages` = `dist/` 내용만 루트에 (Pages 소스: `gh-pages` / `/`, legacy build)
-- 사이트: https://kjs508077-commits.github.io/Hyehws-guide/ (1~2분 뒤 반영)
-- 저장소 이름이 `Hyehws-guide`(생성 시 오타)입니다. `hyehwa-guide`로 이름을 바꾸면
-  Pages 주소도 `https://kjs508077-commits.github.io/hyehwa-guide/` 로 바뀌므로,
-  이름을 바꾼 뒤에는 `python3 make_qr.py "새 URL" downloads/hyehwa-guide-qr.png` 로 QR을 다시 만들어야 합니다.
+- 사이트: https://kjs508077-commits.github.io/hyehwa-guide/ (1~2분 뒤 반영)
+- 2026-11-29에 저장소 이름을 `Hyehws-guide`(생성 시 오타) → **`hyehwa-guide`** 로 바꾸었습니다.
+  Pages 주소도 아래처럼 바뀌었으니, 이름이나 주소가 다시 바뀌면
+  `python3 make_qr.py "새 URL" downloads/hyehwa-guide-qr.png` 로 QR을 다시 만들어야 합니다.
 - 인증: 이 작업 환경의 git은 GitHub 연결로 이미 로그인돼 있습니다(저장소 생성·이름 변경 권한은 없음).
 
 ## 내용 원칙 (2026-11-29 수정)

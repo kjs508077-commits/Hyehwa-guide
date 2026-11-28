@@ -2,10 +2,10 @@
 # 혜화문명동 게스트 가이드 — GitHub Pages 배포
 #   사용: sh deploy.sh
 #
-# 저장소: https://github.com/kjs508077-commits/Hyehws-guide
+# 저장소: https://github.com/kjs508077-commits/hyehwa-guide
 #   main      : 소스 그대로
 #   gh-pages  : dist/ 내용만 루트에 (Pages 소스 = gh-pages / (root))
-# 사이트: https://kjs508077-commits.github.io/Hyehws-guide/
+# 사이트: https://kjs508077-commits.github.io/hyehwa-guide/
 #
 # 인증: 이 작업 환경의 git은 GitHub 연결로 이미 로그인돼 있다.
 # (포워드 프록시를 강제로 걸면 403이 나므로 환경변수는 건드리지 않는다.)
@@ -13,7 +13,7 @@ set -e
 cd "$(dirname "$0")"
 ROOT=$(pwd)
 
-REMOTE="https://github.com/kjs508077-commits/Hyehws-guide.git"
+REMOTE="https://github.com/kjs508077-commits/hyehwa-guide.git"
 NAME="kjs508077-commits"
 MAIL="kjs508077-commits@users.noreply.github.com"
 
@@ -44,4 +44,4 @@ git push -f "$REMOTE" gh-pages
 cd "$ROOT"
 rm -rf "$TMP"
 
-echo "done — Pages 반영 1~2분 뒤 https://kjs508077-commits.github.io/Hyehws-guide/ 확인"
+echo "done — Pages 반영 1~2분 뒤 https://kjs508077-commits.github.io/hyehwa-guide/ 확인"

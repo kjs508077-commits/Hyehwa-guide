@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """숙소용 QR 코드 생성 — 배포된 가이드 URL을 담는다.
 
-사용: python3 make_qr.py "https://kjs508077-commits.github.io/Hyehws-guide/" [출력경로]
+사용: python3 make_qr.py "https://kjs508077-commits.github.io/hyehwa-guide/" [출력경로]
 기본 출력: downloads/hyehwa-guide-qr.png
 """
 import pathlib
@@ -13,7 +13,7 @@ from qrcode.image.styledpil import StyledPilImage
 from qrcode.image.styles.colormasks import SolidFillColorMask
 from qrcode.image.styles.moduledrawers.pil import RoundedModuleDrawer
 
-URL = sys.argv[1] if len(sys.argv) > 1 else "https://kjs508077-commits.github.io/Hyehws-guide/"
+URL = sys.argv[1] if len(sys.argv) > 1 else "https://kjs508077-commits.github.io/hyehwa-guide/"
 OUT = pathlib.Path(sys.argv[2] if len(sys.argv) > 2 else "downloads/hyehwa-guide-qr.png")
 
 qr = qrcode.QRCode(
