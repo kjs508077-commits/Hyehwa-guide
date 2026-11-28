@@ -11,13 +11,14 @@
 ```
 index.html            껍데기(상단바·언어 토글·탭바·라이트박스)
 assets/style.css      디자인 (늘담 가이드와 같은 팔레트 계열, 혜화용 색으로 조정)
-assets/app.js         화면 렌더 · 언어 전환 · 복사 · 아코디언 · 체크리스트
+assets/app.js         화면 렌더 · 언어 전환 · 복사 · 아코디언 · 체크리스트 · 영상 재생
 i18n/{ko,en,zh,ja}.json  4개 국어 문구 (구조 동일)
 img/*.webp            사진 (모두 WebP)
 build.py              검증 + dist 빌드 (+ --preview 로 단일 HTML 미리보기)
 deploy.sh             빌드 → main 푸시 → gh-pages 강제 푸시
 make_qr.py            배포 URL QR 코드 생성
 scripts/verify_live.py 배포본을 모바일 뷰포트(430×932)로 열어 4개 국어 확인 + 스크린샷
+scripts/verify_way_video.py  배포본 오시는 길 영상 카드(4개 국어·포스터·임베드) 확인 + 스크린샷
 dist/                 배포용 결과물
 ```
 
@@ -67,9 +68,9 @@ sh deploy.sh     # build.py → main 푸시 → gh-pages(강제) 푸시
 | 건조기 | LG전자 듀얼 인버터 히트펌프 트롬 건조기 10kg, RH10WTA |
 | 보일러 | 경동나비엔 NR-60DS |
 | 도어락 | KOCOM (밖: 터치 후 비밀번호+*, 안: 손잡이 그대로) |
+| 오시는 길 영상 | 유튜브 Shorts `PcwylFau_mM` (채널 @hoyajjuns, 1분 20초) — 노션 `How to find us` 페이지(https://www.notion.so/How-to-find-us-248dd2d318778028886fde8a1a4d2eb4) 맨 위 영상. 포스터는 영상 섬네일 중간 프레임을 잘라 `img/video-frame.webp`로 저장, 누르면 임베드 재생 |
 
 ## 사진 가공
-
 - 사용자가 보낸 도어락·보일러·쓰레기 사진: 상단 사진 부분만 잘라 WebP로 저장
   (`doorlock-out`, `doorlock-in`, `trash-trolley`, `trash-spot`)
 - 보일러는 같은 기기(NR-60DS)의 깨끗한 사진을 pptx에서 잘라 사용 (`boiler-panel`)
@@ -86,3 +87,8 @@ python3 scripts/verify_live.py [배포URL]
 
 430×932 모바일 뷰포트로 배포본을 열어 4개 국어의 제목·쓰레기 기본 안내·세탁기 위치를 확인하고,
 `downloads/hyehwa-guide-updated-<lang>.png` · `-trash-<lang>.png` · `-laundry-<lang>.png` 를 저장합니다.
+
+오시는 길 영상은 `scripts/verify_way_video.py`로 따로 확인합니다(4개 국어 문구·포스터 로드·YouTube 링크·
+재생 버튼을 누른 뒤 `PcwylFau_mM` 임베드로 바뀌는지). 스크린샷은 `downloads/hyehwa-guide-way-video.png`
+(한국어) 와 `-en/-zh/-ja.png` 입니다. 헤드리스 브라우저는 YouTube 봇 확인이 뜰 수 있어 실제 재생 화면은
+Chrome에서 확인해 `downloads/hyehwa-guide-way-video-playing.png` 로 저장했습니다(1분 20초 Shorts 재생 확인).

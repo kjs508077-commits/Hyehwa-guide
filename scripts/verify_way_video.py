@@ -76,7 +76,7 @@ with sync_playwright() as p:
                         w: f ? Math.round(f.getBoundingClientRect().width) : 0,
                         h: f ? Math.round(f.getBoundingClientRect().height) : 0};
             }""")
-            page.screenshot(path=str(OUT / "hyehwa-guide-way-video-playing.png"))
+            page.screenshot(path=str(OUT / "hyehwa-guide-way-video-playing-headless.png"))  # headless may show a bot check; real playback is checked in Chrome
 
         rows.append({
             "lang": code, "title": title in box_text, "play": play in box_text,
