@@ -362,7 +362,9 @@
       {
         "icon": "🧺",
         "title": "Towels & supplies",
-        "body": "Towels are inside the bathroom. A hair dryer and an iron are provided too."
+        "body": "Towels are kept inside the bathroom. The hair dryer and the hand iron are in the vanity drawer.",
+        "photo": "img/vanity-drawer.webp",
+        "cap": "Vanity drawer — hair dryer and hand iron"
       },
       {
         "icon": "🧳",
@@ -484,13 +486,13 @@
             },
             {
               "type": "photo",
-              "src": "img/boiler-panel.webp",
-              "cap": "The actual controller (Kyungdong Navien NR-60DS)"
+              "src": "img/boiler-panel-en.webp",
+              "cap": "The actual controller (Kyungdong Navien NR-60DS) — follow the 1·2 and ✕ marks"
             },
             {
               "type": "note",
               "icon": "👆",
-              "text": "Use only the lower up (▲) and down (▼) buttons. Do not press Reserve, Away, Hot water or Power."
+              "text": "Use only the lower up (▲) and down (▼) buttons (1·2 in the photo). Do not press Reserve, Away, Hot water or Power (✕)."
             },
             {
               "type": "diagram",
@@ -545,7 +547,7 @@
           "title": "Washer & dryer",
           "model": "LG Tromm 19kg · LG Tromm 10kg",
           "tone": "plain",
-          "summary": "On the balcony behind the big room curtain · 1 capsule",
+          "summary": "On the balcony behind the big-room curtain · exactly one capsule, inside the drum",
           "blocks": [
             {
               "type": "place",
@@ -558,30 +560,31 @@
             {
               "type": "warn",
               "icon": "🧼",
-              "t": "One capsule only, inside the drum",
-              "d": "Put one detergent capsule from the balcony trolley into the drum with your laundry. Do not put it in the detergent drawer — it can overflow with foam."
+              "t": "Exactly one capsule — inside the drum, not the detergent drawer",
+              "d": "Put exactly one capsule from the balcony trolley into the washing drum together with the laundry — never into the detergent drawer. Two or more capsules can foam over and stop the machine."
+            },
+            {
+              "type": "photo",
+              "src": "img/detergent-capsule.webp",
+              "cap": "One capsule — kept on the trolley on the balcony"
             },
             {
               "type": "steps",
               "title": "Washer (below, LG Tromm 19kg)",
               "photo": "img/washer-panel.webp",
-              "cap": "Washer panel — power, dial, start/pause",
+              "cap": "Washer panel — red numbers in the photo: 1 power · 2 standard course · 3 start/pause",
               "steps": [
                 {
-                  "t": "Power",
-                  "d": "Press the power button on the left."
+                  "t": "Power (1)",
+                  "d": "Put one capsule and the laundry in the drum, then press the power button at the lower left."
                 },
                 {
-                  "t": "One capsule and your laundry",
-                  "d": "Put one capsule and the laundry into the drum."
+                  "t": "Turn the dial to Standard (2)",
+                  "d": "Turn the dial to the standard course."
                 },
                 {
-                  "t": "Turn the dial to Standard",
-                  "d": "Set the dial to the standard course."
-                },
-                {
-                  "t": "Start / Pause",
-                  "d": "Press start on the right to begin."
+                  "t": "Start / Pause (3)",
+                  "d": "Press the start button at the lower right to begin."
                 }
               ]
             },
@@ -589,23 +592,19 @@
               "type": "steps",
               "title": "Dryer (above, LG Tromm 10kg)",
               "photo": "img/dryer-panel.webp",
-              "cap": "Dryer panel — power, dial, start/pause",
+              "cap": "Dryer panel — red numbers in the photo: 1 power · 2 course · 3 start/pause",
               "steps": [
                 {
-                  "t": "Move the laundry up",
-                  "d": "When the wash finishes, move it to the dryer."
+                  "t": "Power (1)",
+                  "d": "Move the wet laundry to the dryer above, then press the power button at the lower left."
                 },
                 {
-                  "t": "Power",
-                  "d": "Press the dryer power button."
-                },
-                {
-                  "t": "Turn the dial to Standard or Towels",
+                  "t": "Turn the dial to Standard or Towels (2)",
                   "d": "Choose the course you want."
                 },
                 {
-                  "t": "Start / Pause",
-                  "d": "Press start to begin drying."
+                  "t": "Start / Pause (3)",
+                  "d": "Press the start button at the lower right to begin."
                 }
               ]
             },
@@ -728,7 +727,7 @@
               "type": "warn",
               "icon": "⚠️",
               "t": "Please use the hair dryer provided",
-              "d": "Some appliances from abroad may not work on Korea's 220V and can break. Please use the hair dryer in the home."
+              "d": "Some appliances from abroad may not work on Korea's 220V and can break. Please use the hair dryer kept in the vanity drawer."
             }
           ]
         }

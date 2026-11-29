@@ -308,7 +308,8 @@
       '<div class="block">' +
         '<div class="sec-head"><span class="emoji">🏠</span><div><h2>' + esc(g.otherTitle) + '</h2><p>' + esc(g.otherSub) + '</p></div></div>' +
         g.items.map(function (it) {
-          return '<div class="card" style="margin-top:10px"><h3><span class="em">' + it.icon + '</span>' + esc(it.title) + '</h3><p>' + esc(it.body) + '</p></div>';
+          return '<div class="card" style="margin-top:10px"><h3><span class="em">' + it.icon + '</span>' + esc(it.title) + '</h3><p>' + esc(it.body) + '</p>' +
+            (it.photo ? figbox(it.photo, it.cap, it.title, d) : '') + '</div>';
         }).join('') + '</div>' +
       '<div class="block">' +
         '<div class="sec-head"><span class="emoji">📋</span><div><h2>' + esc(g.rulesTitle) + '</h2><p>' + esc(g.rulesSub) + '</p></div></div>' +

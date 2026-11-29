@@ -27,7 +27,10 @@ IMG = [
     "img/way-05.webp", "img/way-06.webp", "img/way-07.webp", "img/way-08.webp",
     "img/way-09.webp",
     "img/doorlock-out.webp", "img/doorlock-in.webp",
-    "img/boiler-panel.webp", "img/washer-panel.webp", "img/dryer-panel.webp",
+    "img/boiler-panel-ko.webp", "img/boiler-panel-en.webp",
+    "img/boiler-panel-zh.webp", "img/boiler-panel-ja.webp",
+    "img/washer-panel.webp", "img/dryer-panel.webp",
+    "img/detergent-capsule.webp", "img/vanity-drawer.webp",
     "img/trash-trolley.webp", "img/trash-spot.webp",
 ]
 REQUIRED = {
