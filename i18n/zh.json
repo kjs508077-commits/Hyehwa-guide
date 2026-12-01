@@ -66,7 +66,7 @@
       {
         "icon": "🛒",
         "title": "周边",
-        "desc": "大学路 · 散步",
+        "desc": "观光 · 购物 · 眼镜/药局",
         "route": "near"
       },
       {
@@ -881,17 +881,9 @@
           {
             "name": "惠化站（4号线）",
             "meta": "地铁 · 步行约5分钟",
+            "img": "img/near/hyehwa.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.58217,127.001893&query_place_id=ChIJe-UOjSujfDURny7gQjGg5ZA",
             "q": "혜화역"
-          },
-          {
-            "name": "大学路",
-            "meta": "演出 · 咖啡街",
-            "q": "대학로 소극장"
-          },
-          {
-            "name": "马罗尼埃公园",
-            "meta": "公园 · 小剧场街 · 步行5分钟",
-            "q": "마로니에공원"
           }
         ]
       },
@@ -899,23 +891,45 @@
         "title": "景点",
         "items": [
           {
+            "name": "大学路",
+            "meta": "演出 · 咖啡街",
+            "img": "img/near/daehakro-arts-theater.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5820564,127.0031655&query_place_id=ChIJC5RkL1ajfDURzDWD5xuu5fU",
+            "q": "대학로 소극장"
+          },
+          {
+            "name": "马罗尼埃公园",
+            "meta": "公园 · 小剧场街 · 步行5分钟",
+            "img": "img/near/marronnier-park.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5802039,127.0027912&query_place_id=ChIJbV4Kqi6jfDUReu01VjRdw2c",
+            "q": "마로니에공원"
+          },
+          {
             "name": "骆山公园 · 首尔城郭路",
             "meta": "散步道 · 城郭 · 步行14分钟",
+            "img": "img/near/naksan-park.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.580657099999996,127.00748349999999&query_place_id=ChIJ6RPSci2jfDURXTSdf7JjYp8",
             "q": "낙산공원"
           },
           {
             "name": "昌庆宫",
             "meta": "宫殿 · 步行21分钟 · 周一休",
+            "img": "img/near/changgyeonggung-palace.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5788149,126.9949298&query_place_id=ChIJN9jfPNaifDURz_NR6E1r4Eo",
             "q": "창경궁"
           },
           {
             "name": "益善洞韩屋街",
             "meta": "韩屋小巷 · 咖啡 · 公交14分钟",
+            "img": "img/near/ikseon-dong-hanok-village.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5737132,126.99012710000001&query_place_id=ChIJe4Jbot2ifDUR2zWhruwyaow",
             "q": "익선동한옥거리"
           },
           {
             "name": "东大门 DDP",
             "meta": "设计广场 · 公交16分钟 · 10:00–20:00",
+            "img": "img/near/dongdaemun-design-plaza-ddp.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5665256,127.00922360000001&query_place_id=ChIJ8xRYr29FezUR3AtFqx2pIlw",
             "q": "동대문디자인플라자"
           }
         ]
@@ -926,26 +940,36 @@
           {
             "name": "斗塔(Doota)购物中心",
             "meta": "购物中心 · 地铁11分钟 · 10:30–24:00",
+            "img": "img/near/doota-mall.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5688137,127.00875260000001&query_place_id=ChIJQTmmTJ6jfDURkr3sBgmbdhk",
             "q": "두타몰"
           },
           {
             "name": "现代城市折扣店 东大门店",
             "meta": "10:30–21:00 · 地铁12分钟",
+            "img": "img/near/hyundai-city-outlet-dongdaemun.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5688743,127.0078349&query_place_id=ChIJXTbMdHujfDURDamjRg_3xXM",
             "q": "현대시티아울렛 동대문점"
           },
           {
             "name": "明洞购物街",
             "meta": "购物街 · 地铁16分钟（4号线）",
+            "img": "img/near/myeongdong-shopping-street-2.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5637699,126.9844765&query_place_id=ChIJXz2vx_GifDURImd3aTJZ1VA",
             "q": "명동거리"
           },
           {
             "name": "Olive Young 大学路店",
             "meta": "10:00–22:30 · 步行10分钟",
+            "img": "img/near/olive-young-2.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5839645,127.00216700000001&query_place_id=ChIJM9KjZiujfDURpQ3B9VLMD7A",
             "q": "올리브영 대학로점"
           },
           {
             "name": "大创 大学路店",
             "meta": "10:00–22:00 · 步行5分钟",
+            "img": "img/near/daiso-daehakro.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5835941,127.00195260000001&query_place_id=ChIJN67obZKjfDURfrg6PfzlW_4",
             "q": "다이소 대학로점"
           }
         ]
@@ -956,16 +980,22 @@
           {
             "name": "南大门眼镜街",
             "meta": "眼镜·墨镜150余家 · 地铁19分钟（4号线会贤站）",
+            "img": "img/near/namdaemun-optical-center.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5593968,126.97616439999997&query_place_id=ChIJsYnpMPWifDURBWZwvdhupDA",
             "q": "남대문 안경상가"
           },
           {
             "name": "钟路5街药局街（保宁药局）",
             "meta": "大型药局集中 · 公交18分钟 · 09:00–19:30",
+            "img": "img/near/boryeong-pharmacy.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5711418,127.0003641&query_place_id=ChIJ04LwIiGjfDUR9w7Ya1Tyz48",
             "q": "보령약국 종로5가"
           },
           {
             "name": "温宥药局（钟路5街）",
             "meta": "大型药局 · 公交18分钟 · 08:00–20:00",
+            "img": "img/near/onyu-pharmacy.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5711174,127.00049599999998&query_place_id=ChIJCyb2PCGjfDURggr8VaIxyrQ",
             "q": "온유약국 종로5가"
           }
         ]
@@ -976,26 +1006,36 @@
           {
             "name": "广藏市场",
             "meta": "市场美食街 · 公交14分钟 · 步行30分钟",
+            "img": "img/near/gwangjang-market.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.570038499999995,126.99960379999997&query_place_id=ChIJm3V0fu2ifDURRJ8IMUijVtY",
             "q": "광장시장"
           },
           {
             "name": "Jungdon 炸猪排",
             "meta": "炸猪排 · 步行5分钟 · 11:30–15:30 / 17:00–21:15",
+            "img": "img/near/jungdon.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.581773,127.00108370000001&query_place_id=ChIJ1fcl6CujfDURIfH0uohi-dM",
             "q": "정돈 대학로점"
           },
           {
             "name": "HoHo食堂",
             "meta": "日式 · 步行7分钟 · 11:00–15:00 / 17:00–22:00",
+            "img": "img/near/hoho-sikdang.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5818595,127.00001950000001&query_place_id=ChIJr4m_0yujfDURk7rk0RPmmZA",
             "q": "호호식당 대학로점"
           },
           {
             "name": "惠化刀削面",
             "meta": "刀削面 · 步行11分钟 · 11:00–21:00",
+            "img": "img/near/hyehwa-kalguksu.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5865636,127.00151559999999&query_place_id=ChIJmaJ4HES9fDURewNUBzhTTJg",
             "q": "혜화칼국수"
           },
           {
             "name": "鹤林茶房",
             "meta": "传统茶馆 · 步行4分钟 · 10:00–22:00",
+            "img": "img/near/hakrim-dabang.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5818924,127.0016664&query_place_id=ChIJzZCu7SujfDURGD9aedZkmYM",
             "q": "학림다방"
           }
         ]

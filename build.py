@@ -33,6 +33,8 @@ IMG = [
     "img/detergent-capsule.webp", "img/vanity-drawer.webp",
     "img/trash-trolley.webp", "img/trash-spot.webp",
 ]
+# nearby-place photos: every file under img/near/ is bundled and cache-stamped
+IMG += sorted(str(p.relative_to(ROOT)) for p in (ROOT / "img" / "near").glob("*.webp"))
 REQUIRED = {
     "door code": "4411*",
     "wifi id": "U+Net9D78",
@@ -114,6 +116,18 @@ def main() -> None:
         for best in data[code]["way"]["steps"]:
             if best["img"] not in IMG:
                 fail("[%s] way step image not in IMG list: %s" % (code, best["img"]))
+
+    # every nearby place photo must be a bundled local file (no broken images for guests)
+    for g in data["ko"]["near"]["groups"]:
+        for it in g["items"]:
+            img = it.get("img")
+            if img and img not in IMG:
+                fail("near photo not bundled: %s (%s)" % (img, it["name"]))
+            if not it.get("gmaps"):
+                fail("near item without a Google Maps link: %s" % it["name"])
+    print("near: %d places, %d with a local photo" % (
+        sum(len(g["items"]) for g in data["ko"]["near"]["groups"]),
+        sum(1 for g in data["ko"]["near"]["groups"] for it in g["items"] if it.get("img"))))
 
     # content guards
     app_js = (ROOT / "assets" / "app.js").read_text(encoding="utf-8")
