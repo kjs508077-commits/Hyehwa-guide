@@ -1,0 +1,1089 @@
+{
+  "code": "en",
+  "htmlLang": "en",
+  "docTitle": "Hyehwamun Myeongdong — Guest Guide",
+  "brand": {
+    "name": "Hyehwamun Myeongdong",
+    "en": "HYEHWAMUN MYEONGDONG",
+    "tagline": "A quiet home by Daehak-ro and Naksan Park"
+  },
+  "nav": {
+    "home": "Home",
+    "way": "Directions",
+    "guide": "How to",
+    "trash": "Trash",
+    "checkout": "Checkout"
+  },
+  "ui": {
+    "back": "Back",
+    "copy": "Copy",
+    "copied": "Copied",
+    "copyFail": "Copy failed. Please press and hold to copy.",
+    "close": "Close",
+    "zoom": "Zoom",
+    "map": "Map"
+  },
+  "home": {
+    "kicker": "SEOUL · JONGNO",
+    "title": "Hyehwamun Myeongdong",
+    "sub": "5 min from Hyehwa Station, a quiet home off Daehak-ro",
+    "badge": "Guest guide",
+    "greeting": "Welcome to Hyehwamun Myeongdong 🌿",
+    "greetingSub": "Make yourself at home. Everything you need is here in one place.",
+    "checkin": {
+      "label": "Check-in",
+      "time": "16:00",
+      "note": "Self check-in after"
+    },
+    "checkout": {
+      "label": "Check-out",
+      "time": "12:00",
+      "note": "Please leave by noon"
+    },
+    "wifi": {
+      "title": "Wi-Fi",
+      "sub": "Tap to copy",
+      "id": "Network (ID)",
+      "pw": "Password"
+    },
+    "wayBanner": {
+      "title": "Directions · Building photo",
+      "sub": "Behind building 23 on the map — 23-4 up the stairs"
+    },
+    "tiles": [
+      {
+        "icon": "🛏️",
+        "title": "The space",
+        "desc": "Rooms · Amenities",
+        "route": "space"
+      },
+      {
+        "icon": "🔧",
+        "title": "How to use",
+        "desc": "Door lock · Boiler · Laundry",
+        "route": "guide"
+      },
+      {
+        "icon": "🛒",
+        "title": "Around",
+        "desc": "Sights · shops · pharmacy",
+        "route": "near"
+      },
+      {
+        "icon": "♻️",
+        "title": "Trash",
+        "desc": "Keep on the balcony",
+        "route": "trash"
+      },
+      {
+        "icon": "✅",
+        "title": "Checkout",
+        "desc": "Before you go",
+        "route": "checkout"
+      },
+      {
+        "icon": "💬",
+        "title": "Contact",
+        "desc": "Message the host",
+        "route": "contact"
+      }
+    ]
+  },
+  "way": {
+    "title": "Directions",
+    "sub": "About 5 min from Hyehwa Station Exit 1 · Please check the building photo",
+    "addrLabel": "Address",
+    "addrKo": "서울특별시 종로구 동숭4나길 23-4, B02호",
+    "addrEn": "B02, 23-4, Dongsung 4na-gil, Jongno-gu, Seoul 03085",
+    "pills": [
+      "Semi-basement",
+      "No elevator",
+      "4 steps to the door"
+    ],
+    "mapNaver": "Naver Map",
+    "mapGoogle": "Google Maps",
+    "mapKakao": "KakaoMap",
+    "googleWarn": {
+      "t": "Google Maps can't give walking directions here",
+      "d": "In Korea, Google Maps does not support walking directions. The pin location is correct, so please use Naver Map or KakaoMap to find the way."
+    },
+    "building": {
+      "tag": "Building",
+      "title": "This is the building (23-4)",
+      "photos": [
+        {
+          "src": "img/way-09.webp",
+          "cap": "The 23-4 address plate on the wall"
+        },
+        {
+          "src": "img/way-08.webp",
+          "cap": "Go up the stairs to see building 23-4"
+        }
+      ],
+      "note": "On the map it looks like it is behind building 23 on Dongsung 4na-gil, which makes it hard to find. Walk up the stairs in front of building 23 and you will see 23-4. If you are unsure when you arrive, compare with these photos."
+    },
+    "mapPhoto": {
+      "title": "Walking map",
+      "hint": "Hyehwa Station Exit 1 → 23-4 Dongsung 4na-gil",
+      "cap": "Tap the photo to see it larger. Follow the red line.",
+      "zoom": "Zoom"
+    },
+    "video": {
+      "title": "Walking route video",
+      "hint": "A short video of the actual walk from Hyehwa Station Exit 1 to the house — the turns are easier to follow than in photos.",
+      "play": "Play video",
+      "external": "Watch on YouTube",
+      "note": "YouTube may not open in mainland China and some other regions. If it doesn't play, please follow the photos below."
+    },
+    "stepsTitle": "Walking directions",
+    "stepsSub": "Follow the red arrows in each photo",
+    "steps": [
+      {
+        "t": "Hyehwa Station Exit 1",
+        "d": "Take Line 4 to Hyehwa Station and leave by Exit 1. Walk toward Daehak-ro.",
+        "img": "img/way-01.webp"
+      },
+      {
+        "t": "GS25 · COMPOSE Coffee corner",
+        "d": "At the corner with GS25 on your left and COMPOSE Coffee on your right, take the street to the right.",
+        "img": "img/way-02.webp"
+      },
+      {
+        "t": "In front of Starbucks",
+        "d": "At the red-brick Starbucks building, turn left into the narrow alley.",
+        "img": "img/way-03.webp"
+      },
+      {
+        "t": "Danmak Theater corner",
+        "d": "At the corner of the Danmak Theater building, turn right into the alley.",
+        "img": "img/way-04.webp"
+      },
+      {
+        "t": "The yellow café building",
+        "d": "In front of the yellow café building, keep to the left.",
+        "img": "img/way-05.webp"
+      },
+      {
+        "t": "Uphill past the big tree",
+        "d": "Follow the road with the big tree and keep going up a little.",
+        "img": "img/way-06.webp"
+      },
+      {
+        "t": "The red-brick building",
+        "d": "Pass the red-brick building and head toward the stairs.",
+        "img": "img/way-07.webp"
+      },
+      {
+        "t": "Go up the stairs",
+        "d": "At the top of the stairs you will see building 23-4. It is hard to find on the map alone, so please check this photo.",
+        "img": "img/way-08.webp"
+      },
+      {
+        "t": "Arrive at 23-4",
+        "d": "Look for the 23-4 address plate on the wall. The entrance (B02) is 4 steps down from the building.",
+        "img": "img/way-09.webp"
+      }
+    ],
+    "taxi": {
+      "title": "Coming by taxi",
+      "body": "Show or copy the address below for the driver. Saying “Dongsung 4na-gil 23-4” helps.",
+      "addr": "서울 종로구 동숭4나길 23-4",
+      "copy": "Copy Korean address"
+    },
+    "caution": {
+      "title": "Lots of luggage? Take a taxi",
+      "body": "There is no elevator and there are stairs. With large suitcases it is easier to take a taxi from Hyehwa Station."
+    },
+    "parking": {
+      "title": "Parking",
+      "body": "There is no parking in the building. Please use a public car park near Daehak-ro.",
+      "link": "Find parking"
+    }
+  },
+  "space": {
+    "title": "The space",
+    "sub": "2 bedrooms · 3 queen beds · up to 6 guests",
+    "lead": "A bright semi-basement home. Two bedrooms with three queen beds, enough for up to 6 guests.",
+    "rooms": [
+      {
+        "icon": "🛏️",
+        "t": "Large bedroom",
+        "d": "2 queen beds · vanity"
+      },
+      {
+        "icon": "🛏️",
+        "t": "Small bedroom",
+        "d": "1 queen bed"
+      },
+      {
+        "icon": "🍽️",
+        "t": "Dining",
+        "d": "Table · 4 chairs"
+      },
+      {
+        "icon": "🍳",
+        "t": "Kitchen",
+        "d": "Sink · microwave · kettle"
+      },
+      {
+        "icon": "🛁",
+        "t": "Bathroom",
+        "d": "Shower · sink"
+      },
+      {
+        "icon": "🧺",
+        "t": "Laundry",
+        "d": "Balcony behind the big room curtain"
+      }
+    ],
+    "amenitiesTitle": "Amenities",
+    "amenities": [
+      "Wi-Fi",
+      "Air conditioning",
+      "Underfloor heating",
+      "Dehumidifier",
+      "Washer",
+      "Dryer",
+      "Fridge",
+      "Microwave",
+      "Electric kettle",
+      "Basic cookware",
+      "Hair dryer",
+      "Iron",
+      "Indoor slippers"
+    ],
+    "spacesTitle": "Room by room",
+    "spacesSub": "Tap a photo to see it larger",
+    "spaces": [
+      {
+        "key": "bedbig",
+        "icon": "🛏️",
+        "title": "Large bedroom",
+        "photo": "img/space-bed-big.webp",
+        "body": "The larger bedroom with two queen beds and a vanity. Plenty of daylight through the window.",
+        "chips": [
+          "2 queen beds",
+          "Vanity",
+          "Balcony behind curtain"
+        ]
+      },
+      {
+        "key": "bedsmall",
+        "icon": "🛏️",
+        "title": "Small bedroom",
+        "photo": "img/space-bed-small.webp",
+        "body": "A quiet bedroom with one queen bed, a wooden chair and a small shelf.",
+        "chips": [
+          "1 queen bed",
+          "Wooden chair"
+        ]
+      },
+      {
+        "key": "dining",
+        "icon": "🍽️",
+        "title": "Dining",
+        "photo": "img/space-dining.webp",
+        "body": "A round table for four, open to the kitchen — a good spot to eat and talk.",
+        "chips": [
+          "Seats 4",
+          "Open to kitchen"
+        ]
+      },
+      {
+        "key": "kitchen",
+        "icon": "🍳",
+        "title": "Kitchen",
+        "photo": "img/space-kitchen.webp",
+        "body": "Sink, cabinets, microwave and an electric kettle, with cookware and dishes provided.",
+        "chips": [
+          "Sink",
+          "Microwave",
+          "Kettle"
+        ]
+      },
+      {
+        "key": "bath",
+        "icon": "🛁",
+        "title": "Bathroom",
+        "photo": "img/space-bath.webp",
+        "body": "Shower, sink and toilet. Shampoo and body wash are provided.",
+        "chips": [
+          "Shower",
+          "Sink",
+          "Vent fan"
+        ]
+      },
+      {
+        "key": "laundry",
+        "icon": "🧺",
+        "title": "Laundry",
+        "photo": "img/space-laundry.webp",
+        "body": "On the balcony behind the big room curtain: washer below, dryer above. Detergent is on the balcony trolley.",
+        "chips": [
+          "Washer 19kg",
+          "Dryer 10kg",
+          "Detergent"
+        ]
+      },
+      {
+        "key": "lounge",
+        "icon": "🪴",
+        "title": "A place to sit",
+        "photo": "img/space-lounge.webp",
+        "body": "A small corner with a green armchair beside the olive tree — good for reading or a chat.",
+        "chips": [
+          "Armchair",
+          "Olive tree"
+        ]
+      }
+    ]
+  },
+  "guide": {
+    "title": "How to use",
+    "sub": "What you need inside the home",
+    "door": {
+      "title": "Door code",
+      "code": "4411*",
+      "hint": "Touch the lock lightly, press 4411 and then the star (*) key. Not #.",
+      "foot": "From inside, just turn the handle — no other buttons needed."
+    },
+    "wifi": {
+      "title": "Wi-Fi",
+      "sub": "Tap to copy",
+      "id": "Network (ID)",
+      "pw": "Password"
+    },
+    "items": [
+      {
+        "icon": "🍳",
+        "title": "Kitchen",
+        "body": "Cookware, dishes, a microwave and an electric kettle are provided. Please open the hood or a window while cooking."
+      },
+      {
+        "icon": "🧺",
+        "title": "Towels & supplies",
+        "body": "Towels are kept inside the bathroom. The hair dryer and the hand iron are in the vanity drawer.",
+        "photo": "img/vanity-drawer.webp",
+        "cap": "Vanity drawer — hair dryer and hand iron"
+      },
+      {
+        "icon": "🧳",
+        "title": "Luggage storage",
+        "body": "On your check-in or check-out day we can usually keep your luggage free of charge. Please message us in advance."
+      }
+    ],
+    "rulesTitle": "House rules",
+    "rulesSub": "A home shared with neighbours",
+    "rules": [
+      {
+        "icon": "👟",
+        "text": "Please take off your shoes indoors and wear the indoor slippers. Do not go outside in the slippers."
+      },
+      {
+        "icon": "🚭",
+        "text": "The whole building is non-smoking. A fine of up to KRW 300,000 may apply. Even if you smoke outside, put the butts in the indoor bin."
+      },
+      {
+        "icon": "🚫",
+        "text": "No hair dyeing (Staining on towels, bedding, or bathroom surfaces may incur cleaning/replacement fees.)"
+      },
+      {
+        "icon": "🤫",
+        "text": "Please keep quiet after 9 PM. Dragging a suitcase at night can wake the neighbours."
+      },
+      {
+        "icon": "👥",
+        "text": "Visitors count as guests. Please let us know in advance if you will have visitors."
+      },
+      {
+        "icon": "🚽",
+        "text": "Put tissues, wet wipes and sanitary products in the bin, not the toilet. A blocked toilet may incur a repair charge."
+      },
+      {
+        "icon": "🚿",
+        "text": "After showering, leave the bathroom door open and keep the vent fan running."
+      },
+      {
+        "icon": "🧹",
+        "text": "Cleaning service is not provided during your stay."
+      },
+      {
+        "icon": "🛎",
+        "text": "If something is lost or damaged, please tell the host first. Compensation may be charged under the platform terms."
+      }
+    ],
+    "appliances": {
+      "title": "Appliances",
+      "sub": "Door lock · Boiler · Washer and dryer",
+      "hint": "Tap a card to open it",
+      "items": [
+        {
+          "key": "door",
+          "icon": "🔑",
+          "title": "Door lock",
+          "model": "KOCOM",
+          "tone": "plain",
+          "summary": "Outside: touch, then code. Inside: just the handle",
+          "blocks": [
+            {
+              "type": "steps",
+              "title": "Opening from outside",
+              "photo": "img/doorlock-out.webp",
+              "cap": "KOCOM lock — touch lightly, then the code and *",
+              "steps": [
+                {
+                  "t": "Touch it lightly",
+                  "d": "The number keys light up."
+                },
+                {
+                  "t": "Press 4411, then *",
+                  "d": "Not # — the star is what unlocks it."
+                },
+                {
+                  "t": "Turn the handle",
+                  "d": "Push the handle down to open the door."
+                }
+              ]
+            },
+            {
+              "type": "diagram",
+              "kind": "doorIn",
+              "title": "Opening from inside",
+              "photo": "img/doorlock-in.webp",
+              "goodLabel": "Just turn the handle",
+              "goodNote": "It opens with no other steps",
+              "badLabel": "Buttons / locking",
+              "badNote": "You don't need to press anything",
+              "caption": "Inside, turning the handle opens the door.",
+              "steps": [
+                {
+                  "t": "Turn the handle to go out",
+                  "d": "No button needs to be pressed from inside."
+                },
+                {
+                  "t": "If it won't open",
+                  "d": "Message us on the booking platform and we'll help right away."
+                }
+              ]
+            },
+            {
+              "type": "warn",
+              "icon": "🔒",
+              "t": "If the door won't open",
+              "d": "First check that you pressed the star (*). If it still won't open, message us on the booking platform."
+            }
+          ]
+        },
+        {
+          "key": "boiler",
+          "icon": "🔥",
+          "title": "Boiler",
+          "model": "Kyungdong Navien NR-60DS",
+          "tone": "warn",
+          "summary": "Only up/down, 1℃ at a time · no other buttons",
+          "blocks": [
+            {
+              "type": "warn",
+              "icon": "🔥",
+              "t": "Please try not to touch the boiler",
+              "d": "If you are cold or too warm, message the host first. We will adjust it for you."
+            },
+            {
+              "type": "photo",
+              "src": "img/boiler-panel-en.webp",
+              "cap": "The actual controller (Kyungdong Navien NR-60DS) — follow the 1·2 and ✕ marks"
+            },
+            {
+              "type": "note",
+              "icon": "👆",
+              "text": "Use only the lower up (▲) and down (▼) buttons (1·2 in the photo). Do not press Reserve, Away, Hot water or Power (✕)."
+            },
+            {
+              "type": "diagram",
+              "kind": "boiler",
+              "title": "The control panel",
+              "lcdLabel": "Heating temp.",
+              "tempNote": "Up/down, 1℃ steps",
+              "noTouchLabel": "Do not press",
+              "buttons": [
+                "Reserve",
+                "Away",
+                "Hot water",
+                "Power"
+              ],
+              "caption": "A drawing of the actual control panel."
+            },
+            {
+              "type": "steps",
+              "title": "If you only want to change the temperature",
+              "steps": [
+                {
+                  "t": "Press only up (▲) / down (▼)",
+                  "d": "Each press changes the temperature by 1℃."
+                },
+                {
+                  "t": "Don't change it a lot at once",
+                  "d": "Big jumps in temperature can cause a fault."
+                }
+              ]
+            },
+            {
+              "type": "chips",
+              "title": "Do not press these",
+              "items": [
+                "Reserve",
+                "Away",
+                "Hot water",
+                "Power"
+              ],
+              "note": "Another button can change the settings and stop the heating. If you press one by mistake, tell the host."
+            },
+            {
+              "type": "note",
+              "icon": "☀️",
+              "text": "In summer the heating is off and only hot water runs."
+            }
+          ]
+        },
+        {
+          "key": "laundry",
+          "icon": "🧺",
+          "title": "Washer & dryer",
+          "model": "LG Tromm 19kg · LG Tromm 10kg",
+          "tone": "plain",
+          "summary": "On the balcony behind the big-room curtain · exactly one capsule, inside the drum",
+          "blocks": [
+            {
+              "type": "place",
+              "icon": "📍",
+              "t": "Where — the balcony behind the big room curtain",
+              "d": "Open the curtain by the big room window and you will find the door to the balcony. Inside are the washer (below) and dryer (above); detergent and softener are on the trolley beside them.",
+              "photo": "img/space-laundry.webp",
+              "cap": "Washer (below) and dryer (above) on the balcony behind the big room curtain"
+            },
+            {
+              "type": "warn",
+              "icon": "🧼",
+              "t": "Exactly one capsule — inside the drum, not the detergent drawer",
+              "d": "Put exactly one capsule from the balcony trolley into the washing drum together with the laundry — never into the detergent drawer. Two or more capsules can foam over and stop the machine."
+            },
+            {
+              "type": "photo",
+              "src": "img/detergent-capsule.webp",
+              "cap": "One capsule — kept on the trolley on the balcony"
+            },
+            {
+              "type": "steps",
+              "title": "Washer (below, LG Tromm 19kg)",
+              "photo": "img/washer-panel.webp",
+              "cap": "Washer panel — red numbers in the photo: 1 power · 2 standard course · 3 start/pause",
+              "steps": [
+                {
+                  "t": "Power (1)",
+                  "d": "Put one capsule and the laundry in the drum, then press the power button at the lower left."
+                },
+                {
+                  "t": "Turn the dial to Standard (2)",
+                  "d": "Turn the dial to the standard course."
+                },
+                {
+                  "t": "Start / Pause (3)",
+                  "d": "Press the start button at the lower right to begin."
+                }
+              ]
+            },
+            {
+              "type": "steps",
+              "title": "Dryer (above, LG Tromm 10kg)",
+              "photo": "img/dryer-panel.webp",
+              "cap": "Dryer panel — red numbers in the photo: 1 power · 2 course · 3 start/pause",
+              "steps": [
+                {
+                  "t": "Power (1)",
+                  "d": "Move the wet laundry to the dryer above, then press the power button at the lower left."
+                },
+                {
+                  "t": "Turn the dial to Standard or Towels (2)",
+                  "d": "Choose the course you want."
+                },
+                {
+                  "t": "Start / Pause (3)",
+                  "d": "Press the start button at the lower right to begin."
+                }
+              ]
+            },
+            {
+              "type": "chips",
+              "title": "Do not put these in the dryer",
+              "items": [
+                "Wet shoes",
+                "Plastic",
+                "Rubber items",
+                "Soaking wet laundry"
+              ],
+              "note": "For very wet laundry, spin it once more in the washer first."
+            },
+            {
+              "type": "note",
+              "icon": "🌬",
+              "text": "After use, leave the washer and dryer doors open to air them."
+            }
+          ]
+        },
+        {
+          "key": "aircon",
+          "icon": "❄️",
+          "title": "Air conditioning",
+          "model": "Remote",
+          "tone": "plain",
+          "summary": "Remote is in the vanity drawer",
+          "blocks": [
+            {
+              "type": "note",
+              "icon": "🔎",
+              "text": "The remote is in the vanity drawer. In winter it is kept there."
+            },
+            {
+              "type": "steps",
+              "title": "Use the remote",
+              "steps": [
+                {
+                  "t": "Press power",
+                  "d": "Set the temperature and fan speed as you like."
+                },
+                {
+                  "t": "Close the windows",
+                  "d": "Cooling works poorly with doors or windows open."
+                },
+                {
+                  "t": "Turn it off when you leave",
+                  "d": "Please switch the air conditioner off at check-out."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "key": "dehumidifier",
+          "icon": "💧",
+          "title": "Dehumidifier",
+          "model": "Dehumidifier",
+          "tone": "plain",
+          "summary": "Keep it on, empty the tank",
+          "blocks": [
+            {
+              "type": "warn",
+              "icon": "💧",
+              "t": "Please keep the power on",
+              "d": "Leave the dehumidifier switched on to keep the air comfortable. If the red light (tank full) comes on or it stops, empty the water tank."
+            },
+            {
+              "type": "note",
+              "icon": "🙏",
+              "text": "After emptying the tank, switch it back on."
+            }
+          ]
+        },
+        {
+          "key": "hotwater",
+          "icon": "🚿",
+          "title": "Hot water · Bathroom",
+          "model": "Tap",
+          "tone": "plain",
+          "summary": "Turn to hot, wait 30 seconds",
+          "blocks": [
+            {
+              "type": "steps",
+              "title": "Getting warm water",
+              "steps": [
+                {
+                  "t": "Turn the tap to hot",
+                  "d": "Turn it to the left, toward hot water."
+                },
+                {
+                  "t": "Wait about 30 seconds",
+                  "d": "The water takes a moment to heat up."
+                }
+              ]
+            },
+            {
+              "type": "warn",
+              "icon": "🚽",
+              "t": "Please don't flush tissues",
+              "d": "Put tissues, wet wipes and sanitary products in the bin, not the toilet. A blocked toilet may incur a repair charge."
+            },
+            {
+              "type": "note",
+              "icon": "🌬",
+              "text": "After showering, leave the door open and keep the vent fan running."
+            }
+          ]
+        },
+        {
+          "key": "power",
+          "icon": "🔌",
+          "title": "220V · Power",
+          "model": "Hair dryer · Irons",
+          "tone": "warn",
+          "summary": "Some foreign appliances can break",
+          "blocks": [
+            {
+              "type": "warn",
+              "icon": "⚠️",
+              "t": "Please use the hair dryer provided",
+              "d": "Some appliances from abroad may not work on Korea's 220V and can break. Please use the hair dryer kept in the vanity drawer."
+            }
+          ]
+        }
+      ]
+    },
+    "otherTitle": "Other notes",
+    "otherSub": "Kitchen · Supplies · Luggage"
+  },
+  "trash": {
+    "title": "Trash & recycling",
+    "sub": "Just collect it on the balcony behind the big room curtain",
+    "lead": "Bags for each type of waste are on the balcony trolley behind the big room curtain. Put your waste in the bags, tie them, and leave them on the balcony. Please take waste outside only if you really need to or want to — it is better not to put it out if you can help it.",
+    "zones": [
+      {
+        "title": "Balcony trolley, big room (keep it here)",
+        "photo": "img/trash-trolley.webp",
+        "cap": "Balcony trolley — one plastic bin and a two-slot box",
+        "items": [
+          {
+            "text": "Yellow bag = food waste",
+            "swatch": "#E8C53A"
+          },
+          {
+            "text": "White bag = general waste (diapers, tissues)",
+            "swatch": "#F4F2EC"
+          },
+          {
+            "text": "Large white bag = recycling (bottles, cans, paper)",
+            "swatch": "#FFFFFF"
+          },
+          {
+            "text": "Small white bag = for the indoor bin",
+            "swatch": "#E9E6DE"
+          }
+        ],
+        "body": "The plastic bin holds food and general waste; the two-slot box holds recycling and bags for the indoor bin. Leave your tied bags here."
+      },
+      {
+        "title": "Outside disposal point — only if you want to",
+        "photo": "img/trash-spot.webp",
+        "cap": "The trash point at the top of the stairs",
+        "items": [
+          {
+            "text": "Only if you really need or want to",
+            "swatch": "#A2653F"
+          },
+          {
+            "text": "Mon / Wed / Fri, 19:00–21:00",
+            "swatch": "#C9B8A0"
+          }
+        ],
+        "body": "This is the trash point at the top of the stairs. In most cases you do not need to use it — keeping the bags on the balcony is enough."
+      }
+    ],
+    "schedule": {
+      "title": "Outside disposal days and time (reference only)",
+      "days": [
+        "Mon",
+        "Wed",
+        "Fri"
+      ],
+      "time": "19:00–21:00",
+      "body": "If you do take waste outside, use the disposal point at the top of the stairs on Monday, Wednesday or Friday between 19:00 and 21:00. At other times, keep it on the balcony rather than at the stairs. Taking it outside is optional."
+    },
+    "stepsTitle": "Please do this",
+    "steps": [
+      {
+        "t": "Sort it into bags",
+        "d": "Food in the yellow bag, general waste in a white bag, recycling in a large white bag."
+      },
+      {
+        "t": "Tie the bags tightly",
+        "d": "Tie them so that no smell escapes."
+      },
+      {
+        "t": "Leave them on the balcony behind the big room curtain",
+        "d": "That is all you need to do. The host and cleaning team clear them after check-out."
+      },
+      {
+        "t": "Take it outside only if you want to",
+        "d": "If you really need or want to, put it at the stairs on Mon/Wed/Fri 19:00–21:00. Leaving it on the balcony is fine too."
+      }
+    ],
+    "tipsTitle": "Tricky items",
+    "tips": [
+      "Receipts and luggage tags are general waste, not recycling.",
+      "Drain leftovers and put them in the yellow bag.",
+      "Empty and squash plastic bottles.",
+      "Poor sorting can cause complaints. If you are unsure, message us."
+    ],
+    "note": "At check-out, simply leave the bags you have collected on the balcony. Taking waste outside is only if you really need or want to.",
+    "default": {
+      "icon": "🏠",
+      "title": "By default, just keep it on the balcony",
+      "body": "Sort your waste into the bags on the balcony trolley behind the big room curtain and leave them there. The host and cleaning team take care of them after check-out. You do not need to take anything outside."
+    }
+  },
+  "checkout": {
+    "title": "Checkout",
+    "sub": "Please leave by 12:00 noon",
+    "time": "12:00",
+    "checklistTitle": "Before you go, please check",
+    "checklist": [
+      {
+        "id": "trash",
+        "t": "Sort the trash and leave it on the balcony"
+      },
+      {
+        "id": "dishes",
+        "t": "Wash the dishes and kitchenware you used"
+      },
+      {
+        "id": "ac",
+        "t": "Turn off the air conditioner"
+      },
+      {
+        "id": "boiler",
+        "t": "Turn off the boiler"
+      },
+      {
+        "id": "light",
+        "t": "Turn off all the lights"
+      },
+      {
+        "id": "window",
+        "t": "Close the windows"
+      },
+      {
+        "id": "water",
+        "t": "In winter, leave a tap running in a thin trickle"
+      },
+      {
+        "id": "lock",
+        "t": "Lock the door"
+      }
+    ],
+    "done": "All checked. Thank you!",
+    "late": {
+      "title": "Late check-out",
+      "body": "If you need it, message us in advance. It depends on the next guest's schedule."
+    },
+    "thanks": "We hope you rested well. See you next time 🌿"
+  },
+  "near": {
+    "title": "Around the stay",
+    "sub": "From a 5-minute walk to one stop away",
+    "groups": [
+      {
+        "title": "Very close",
+        "items": [
+          {
+            "name": "Hyehwa Station (Line 4)",
+            "meta": "Subway · about 5 min on foot",
+            "img": "img/near/hyehwa.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.58217,127.001893&query_place_id=ChIJe-UOjSujfDURny7gQjGg5ZA",
+            "q": "혜화역"
+          }
+        ]
+      },
+      {
+        "title": "Sights",
+        "items": [
+          {
+            "name": "Daehak-ro",
+            "meta": "Theatre · café street",
+            "img": "img/near/daehakro-arts-theater.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5820564,127.0031655&query_place_id=ChIJC5RkL1ajfDURzDWD5xuu5fU",
+            "q": "대학로 소극장"
+          },
+          {
+            "name": "Marronnier Park",
+            "meta": "Park · small theatres · 5 min walk",
+            "img": "img/near/marronnier-park.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5802039,127.0027912&query_place_id=ChIJbV4Kqi6jfDUReu01VjRdw2c",
+            "q": "마로니에공원"
+          },
+          {
+            "name": "Naksan Park & Seoul city wall",
+            "meta": "Walks · city wall · 14 min walk",
+            "img": "img/near/naksan-park.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.580657099999996,127.00748349999999&query_place_id=ChIJ6RPSci2jfDURXTSdf7JjYp8",
+            "q": "낙산공원"
+          },
+          {
+            "name": "Changgyeonggung Palace",
+            "meta": "Palace · 21 min walk · closed Mondays",
+            "img": "img/near/changgyeonggung-palace.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5788149,126.9949298&query_place_id=ChIJN9jfPNaifDURz_NR6E1r4Eo",
+            "q": "창경궁"
+          },
+          {
+            "name": "Ikseon-dong hanok alley",
+            "meta": "Old hanok lanes · cafés · 14 min by bus",
+            "img": "img/near/ikseon-dong-hanok-village.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5737132,126.99012710000001&query_place_id=ChIJe4Jbot2ifDUR2zWhruwyaow",
+            "q": "익선동한옥거리"
+          },
+          {
+            "name": "Dongdaemun DDP",
+            "meta": "Design plaza · 16 min by bus · 10:00–20:00",
+            "img": "img/near/dongdaemun-design-plaza-ddp.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5665256,127.00922360000001&query_place_id=ChIJ8xRYr29FezUR3AtFqx2pIlw",
+            "q": "동대문디자인플라자"
+          }
+        ]
+      },
+      {
+        "title": "Shopping",
+        "items": [
+          {
+            "name": "Doota Mall",
+            "meta": "Shopping mall · 11 min by subway · 10:30–24:00",
+            "img": "img/near/doota-mall.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5688137,127.00875260000001&query_place_id=ChIJQTmmTJ6jfDURkr3sBgmbdhk",
+            "q": "두타몰"
+          },
+          {
+            "name": "Hyundai City Outlet Dongdaemun",
+            "meta": "10:30–21:00 · 12 min by subway",
+            "img": "img/near/hyundai-city-outlet-dongdaemun.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5688743,127.0078349&query_place_id=ChIJXTbMdHujfDURDamjRg_3xXM",
+            "q": "현대시티아울렛 동대문점"
+          },
+          {
+            "name": "Myeongdong shopping street",
+            "meta": "Shopping street · 16 min by subway (Line 4)",
+            "img": "img/near/myeongdong-shopping-street-2.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5637699,126.9844765&query_place_id=ChIJXz2vx_GifDURImd3aTJZ1VA",
+            "q": "명동거리"
+          },
+          {
+            "name": "Olive Young Daehak-ro",
+            "meta": "10:00–22:30 · 10 min walk",
+            "img": "img/near/olive-young-2.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5839645,127.00216700000001&query_place_id=ChIJM9KjZiujfDURpQ3B9VLMD7A",
+            "q": "올리브영 대학로점"
+          },
+          {
+            "name": "Daiso Daehak-ro",
+            "meta": "10:00–22:00 · 5 min walk",
+            "img": "img/near/daiso-daehakro.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5835941,127.00195260000001&query_place_id=ChIJN67obZKjfDURfrg6PfzlW_4",
+            "q": "다이소 대학로점"
+          }
+        ]
+      },
+      {
+        "title": "Glasses & pharmacy",
+        "items": [
+          {
+            "name": "Namdaemun optical street",
+            "meta": "150+ eyewear shops · 19 min by subway (Hoehyeon, Line 4)",
+            "img": "img/near/namdaemun-optical-center.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5593968,126.97616439999997&query_place_id=ChIJsYnpMPWifDURBWZwvdhupDA",
+            "q": "남대문 안경상가"
+          },
+          {
+            "name": "Jongno 5-ga pharmacy street (Boryeong)",
+            "meta": "Big pharmacies side by side · 18 min by bus · 09:00–19:30",
+            "img": "img/near/boryeong-pharmacy.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5711418,127.0003641&query_place_id=ChIJ04LwIiGjfDUR9w7Ya1Tyz48",
+            "q": "보령약국 종로5가"
+          },
+          {
+            "name": "Onyu Pharmacy (Jongno 5-ga)",
+            "meta": "Big pharmacy · 18 min by bus · 08:00–20:00",
+            "img": "img/near/onyu-pharmacy.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5711174,127.00049599999998&query_place_id=ChIJCyb2PCGjfDURggr8VaIxyrQ",
+            "q": "온유약국 종로5가"
+          }
+        ]
+      },
+      {
+        "title": "Food & cafés",
+        "items": [
+          {
+            "name": "Gwangjang Market",
+            "meta": "Market food alleys · 14 min by bus · 30 min walk",
+            "img": "img/near/gwangjang-market.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.570038499999995,126.99960379999997&query_place_id=ChIJm3V0fu2ifDURRJ8IMUijVtY",
+            "q": "광장시장"
+          },
+          {
+            "name": "Jungdon",
+            "meta": "Donkatsu · 5 min walk · 11:30–15:30 / 17:00–21:15",
+            "img": "img/near/jungdon.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.581773,127.00108370000001&query_place_id=ChIJ1fcl6CujfDURIfH0uohi-dM",
+            "q": "정돈 대학로점"
+          },
+          {
+            "name": "HoHo Sikdang",
+            "meta": "Japanese · 7 min walk · 11:00–15:00 / 17:00–22:00",
+            "img": "img/near/hoho-sikdang.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5818595,127.00001950000001&query_place_id=ChIJr4m_0yujfDURk7rk0RPmmZA",
+            "q": "호호식당 대학로점"
+          },
+          {
+            "name": "Hyehwa Kalguksu",
+            "meta": "Noodle soup · 11 min walk · 11:00–21:00",
+            "img": "img/near/hyehwa-kalguksu.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5865636,127.00151559999999&query_place_id=ChIJmaJ4HES9fDURewNUBzhTTJg",
+            "q": "혜화칼국수"
+          },
+          {
+            "name": "Hakrim Dabang",
+            "meta": "Old tea house · 4 min walk · 10:00–22:00",
+            "img": "img/near/hakrim-dabang.webp",
+            "gmaps": "https://www.google.com/maps/search/?api=1&query=37.5818924,127.0016664&query_place_id=ChIJzZCu7SujfDURGD9aedZkmYM",
+            "q": "학림다방"
+          }
+        ]
+      }
+    ],
+    "foot": "Hours can change. Travel times are map estimates — tap a name to check the latest on the map."
+  },
+  "contact": {
+    "title": "Contact & emergencies",
+    "sub": "Message us",
+    "body": "If you have a question or a problem, leave a message on the platform you booked with. We will reply as soon as we see it.",
+    "channels": [
+      {
+        "name": "Airbnb",
+        "d": "Messages → send to host"
+      },
+      {
+        "name": "Booking.com",
+        "d": "Reservation → message the host"
+      },
+      {
+        "name": "Trip.com",
+        "d": "Reservation → message"
+      }
+    ],
+    "note": "We can't take phone calls. Leave a message and we will reply in order.",
+    "emgTitle": "Emergencies",
+    "emg": [
+      {
+        "n": "119",
+        "d": "Fire · ambulance"
+      },
+      {
+        "n": "112",
+        "d": "Police"
+      },
+      {
+        "n": "1330",
+        "d": "Tourist hotline · 24h"
+      }
+    ],
+    "emgFoot": "If life or safety is at risk, call 119 first."
+  },
+  "foot": {
+    "addr": "B02, 23-4, Dongsung 4na-gil, Jongno-gu, Seoul"
+  }
+}
