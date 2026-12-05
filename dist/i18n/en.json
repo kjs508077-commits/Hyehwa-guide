@@ -384,6 +384,10 @@
         "text": "The whole building is non-smoking. A fine of up to KRW 300,000 may apply. Even if you smoke outside, put the butts in the indoor bin."
       },
       {
+        "icon": "🚫",
+        "text": "No hair dyeing (Staining on towels, bedding, or bathroom surfaces may incur cleaning/replacement fees.)"
+      },
+      {
         "icon": "🤫",
         "text": "Please keep quiet after 9 PM. Dragging a suitcase at night can wake the neighbours."
       },
