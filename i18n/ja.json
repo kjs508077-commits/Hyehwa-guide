@@ -1083,6 +1083,19 @@
     ],
     "emgFoot": "命や安全に関わる場合は、まず119に電話してください。"
   },
+  "event": {
+    "badge": "🎁 SNS投稿イベント",
+    "title": "Olive Young 1万ウォンクーポン",
+    "lead": "ご滞在中、Instagram・X（Twitter）・TikTokに\n宿泊写真を投稿してください。",
+    "stayLabel": "宿名",
+    "stay": "Hyehwa Myeongdong Stay",
+    "search": "Trip.comで検索できます",
+    "tagLabel": "ハッシュタグ",
+    "tags": "#HyehwaMyeongdongStay #ソウル旅行 #恵化宿",
+    "copyTags": "コピー",
+    "how": "チェックアウト前までにスクショをチャットで送っていただければ、\nOlive Young 1万ウォンクーポンをすぐにお送りします 💛",
+    "close": "閉じる・次回から表示しない"
+  },
   "foot": {
     "addr": "ソウル特別市 鐘路区 東崇4na道 23-4, B02号"
   }

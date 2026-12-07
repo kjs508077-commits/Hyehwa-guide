@@ -1083,6 +1083,19 @@
     ],
     "emgFoot": "If life or safety is at risk, call 119 first."
   },
+  "event": {
+    "badge": "🎁 SNS Photo Event",
+    "title": "₩10,000 Olive Young Coupon",
+    "lead": "Share photos of your stay on Instagram, Threads,\nor TikTok while you're here.",
+    "stayLabel": "Stay name",
+    "stay": "Hyehwa Myeongdong Stay",
+    "search": "Searchable on Trip.com",
+    "tagLabel": "Hashtags",
+    "tags": "#HyehwaMyeongdongStay #HyehwaStay #SeoulStay",
+    "copyTags": "Copy",
+    "how": "Send us a screenshot in chat before check-out and we'll\nsend you a ₩10,000 Olive Young mobile coupon right away 💛",
+    "close": "Close · Don't show again"
+  },
   "foot": {
     "addr": "B02, 23-4, Dongsung 4na-gil, Jongno-gu, Seoul"
   }
