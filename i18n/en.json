@@ -107,6 +107,39 @@
       "t": "Google Maps can't give walking directions here",
       "d": "In Korea, Google Maps does not support walking directions. The pin location is correct, so please use Naver Map or KakaoMap to find the way."
     },
+    "airport": {
+      "title": "Getting here from the airport",
+      "hint": "From Incheon and Gimpo airports",
+      "groups": [
+        {
+          "t": "From Incheon Airport (ICN)",
+          "items": [
+            {
+              "m": "Airport bus 6011 (no transfer · recommended)",
+              "d": "Get off at the “Sungkyunkwan Univ. (Hyehwa-dong)” stop (about 65–75 min) → about a 12-minute walk, or a taxi at the base fare"
+            },
+            {
+              "m": "Airport Railroad (AREX) + subway",
+              "d": "Take AREX to Seoul Station → transfer to Line 4 → get off at Hyehwa Station Exit 1 (75–85 min in total) → about a 5-minute walk"
+            }
+          ]
+        },
+        {
+          "t": "From Gimpo Airport (GMP)",
+          "items": [
+            {
+              "m": "Subway",
+              "d": "AREX (transfer at Seoul Station) or Line 5 (transfer at Dongdaemun History & Culture Park) → Line 4 to Hyehwa Station Exit 1 (about 50–55 min)"
+            },
+            {
+              "m": "Bus 601",
+              "d": "Get off at the “Hyehwa Station” stop (about 55 min) → about a 5-minute walk"
+            }
+          ]
+        }
+      ],
+      "note": "If you take a taxi, please show the driver the Korean address in “Coming by taxi” below."
+    },
     "building": {
       "tag": "Building",
       "title": "This is the building (23-4)",
